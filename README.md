@@ -22,20 +22,7 @@ Explore historical price charts and analyze cryptocurrency performance over diff
 Enjoy a clean and intuitive interface that allows for easy navigation and seamless user experience.
 
 ## Installation
-Clone the repository:
 
-
-```markdown
-
-
-git clone https://github.com/jynt1401/Cryptofolio_fullStack.git
-```
-Navigate to the project directory:
-```markdown
-
-
-cd virtual-cryptotrading-react-app
-```
 Install dependencies:
 ```markdown
 
